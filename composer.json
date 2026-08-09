@@ -1,10 +1,10 @@
 {
-    "name": "langleyfoxall/laravel-breadcrumbs",
+    "name": "dotzero/laravel-breadcrumbs",
     "description": "A simple Laravel-style way to create breadcrumbs.",
     "keywords": [
         "laravel"
     ],
-    "homepage": "https://github.com/langleyfoxall/laravel-breadcrumbs",
+    "homepage": "https://github.com/zero-archive/laravel-breadcrumbs",
     "authors": [
         {
             "name": "Dave James Miller",
