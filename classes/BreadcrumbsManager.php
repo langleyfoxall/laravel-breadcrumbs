@@ -132,7 +132,7 @@ class BreadcrumbsManager
      * @param string|null $name The page name.
      * @return bool Whether there is a registered callback with that name.
      */
-    public function exists(string $name = null): bool
+    public function exists(?string $name = null): bool
     {
         if (is_null($name)) {
             try {
@@ -156,7 +156,7 @@ class BreadcrumbsManager
      * @throws \DaveJamesMiller\Breadcrumbs\Exceptions\InvalidBreadcrumbException if the name is (or any ancestor names
      *     are) not registered.
      */
-    public function generate(string $name = null, ...$params): Collection
+    public function generate(?string $name = null, ...$params): Collection
     {
         $origName = $name;
 
@@ -201,7 +201,7 @@ class BreadcrumbsManager
      * @throws \DaveJamesMiller\Breadcrumbs\Exceptions\UnnamedRouteException if no name is given and the current route doesn't have an associated name.
      * @throws \DaveJamesMiller\Breadcrumbs\Exceptions\ViewNotSetException if no view has been set.
      */
-    public function view(string $view, string $name = null, ...$params): HtmlString
+    public function view(string $view, ?string $name = null, ...$params): HtmlString
     {
         $breadcrumbs = $this->generate($name, ...$params);
 
@@ -222,7 +222,7 @@ class BreadcrumbsManager
      * @throws \DaveJamesMiller\Breadcrumbs\Exceptions\UnnamedRouteException if no name is given and the current route doesn't have an associated name.
      * @throws \DaveJamesMiller\Breadcrumbs\Exceptions\ViewNotSetException if no view has been set.
      */
-    public function render(string $name = null, ...$params): HtmlString
+    public function render(?string $name = null, ...$params): HtmlString
     {
         $view = config('breadcrumbs.view');
 
